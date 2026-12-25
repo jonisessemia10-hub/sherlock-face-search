@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://sherlock-face-search.vercel.app/sitemap.xml
+Sitemap: https://sherlock-face-searc.vercel.app/sitemap.xml
